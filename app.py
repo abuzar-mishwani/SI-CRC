@@ -276,6 +276,7 @@ render_html(CUSTOM_CSS)
 MODEL_CONFIGS = {
     "mBERT (Trained on Roman Urdu)": {
         "path": "results/bert-base-multilingual-cased_roman",
+        "hf_repo": "mishwani7/mBERT-Roman-Urdu-Mental-Health",
         "lambda_screen": 0.2437,
         "lambda_exact": 0.0720,
         "native_script": "Roman Urdu",
@@ -283,6 +284,7 @@ MODEL_CONFIGS = {
     },
     "mBERT (Trained on Urdu Script)": {
         "path": "results/bert-base-multilingual-cased_urdu",
+        "hf_repo": "mishwani7/mBERT-Urdu-Nastaliq-Mental-Health",
         "lambda_screen": 0.2797,
         "lambda_exact": 0.0905,
         "native_script": "Urdu Nastaliq",
@@ -290,6 +292,7 @@ MODEL_CONFIGS = {
     },
     "XLM-RoBERTa (Trained on Roman Urdu)": {
         "path": "results/xlm-roberta-base_roman",
+        "hf_repo": "mishwani7/XLM-RoBERTa-Roman-Urdu-Mental-Health",
         "lambda_screen": 0.3081,
         "lambda_exact": 0.0895,
         "native_script": "Roman Urdu",
@@ -297,6 +300,7 @@ MODEL_CONFIGS = {
     },
     "XLM-RoBERTa (Trained on Urdu Script)": {
         "path": "results/xlm-roberta-base_urdu",
+        "hf_repo": "mishwani7/XLM-RoBERTa-Urdu-Nastaliq-Mental-Health",
         "lambda_screen": 0.2974,
         "lambda_exact": 0.0745,
         "native_script": "Urdu Nastaliq",
@@ -307,9 +311,15 @@ MODEL_CONFIGS = {
 LABELS = ["Non-Depression", "Mild Depression", "Moderate Depression", "Severe Depression"]
 
 @st.cache_resource
-def get_model(model_path: str):
-    tokenizer = AutoTokenizer.from_pretrained(model_path, local_files_only=True)
-    model = AutoModelForSequenceClassification.from_pretrained(model_path, local_files_only=True)
+def get_model(model_path: str, hf_repo: str = None):
+    if os.path.exists(model_path):
+        target = model_path
+        local_only = True
+    else:
+        target = hf_repo if hf_repo else model_path
+        local_only = False
+    tokenizer = AutoTokenizer.from_pretrained(target, local_files_only=local_only)
+    model = AutoModelForSequenceClassification.from_pretrained(target, local_files_only=local_only)
     model.eval()
     return tokenizer, model
 
@@ -463,7 +473,7 @@ elif st.session_state["view"] == "results":
 
     # Inference Execution
     with st.spinner("Processing neural forward pass and conformal risk control..."):
-        tokenizer, model = get_model(model_cfg["path"])
+        tokenizer, model = get_model(model_cfg["path"], model_cfg.get("hf_repo"))
         detected_script = detect_script(user_text)
         
         inputs = tokenizer(user_text, return_tensors="pt", truncation=True, max_length=128)

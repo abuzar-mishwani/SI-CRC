@@ -1,4 +1,4 @@
-﻿# Script-Invariant Conformal Risk Control (SI-CRC)
+# Script-Invariant Conformal Risk Control (SI-CRC)
 
 Official research repository for **"Script-Invariant Conformal Risk Control for Urdu and Roman Urdu Clinical Screening"**.
 
@@ -90,13 +90,18 @@ The application provides:
 
 ---
 
-## Model Weights & Checkpoints
+## Pre-Trained Models & Benchmark Datasets
 
-Model checkpoints for mBERT and XLM-RoBERTa are hosted on the Hugging Face Model Hub:
-- `abuzar-mishwani/mBERT-Roman-Urdu-Mental-Health`
-- `abuzar-mishwani/mBERT-Urdu-Nastaliq-Mental-Health`
-- `abuzar-mishwani/XLM-RoBERTa-Roman-Urdu-Mental-Health`
-- `abuzar-mishwani/XLM-RoBERTa-Urdu-Nastaliq-Mental-Health`
+All fine-tuned checkpoints and benchmark partitions are published on the **Hugging Face Hub**:
+
+### Hugging Face Models
+- [mBERT (Roman Urdu Checkpoint)](https://huggingface.co/mishwani7/mBERT-Roman-Urdu-Mental-Health)
+- [mBERT (Urdu Nastaliq Checkpoint)](https://huggingface.co/mishwani7/mBERT-Urdu-Nastaliq-Mental-Health)
+- [XLM-RoBERTa (Roman Urdu Checkpoint)](https://huggingface.co/mishwani7/XLM-RoBERTa-Roman-Urdu-Mental-Health)
+- [XLM-RoBERTa (Urdu Nastaliq Checkpoint)](https://huggingface.co/mishwani7/XLM-RoBERTa-Urdu-Nastaliq-Mental-Health)
+
+### Hugging Face Dataset
+- [Urdu & Roman Urdu Clinical Screening Benchmark](https://huggingface.co/datasets/mishwani7/Urdu-Roman-Urdu-Mental-Health-Benchmark)
 
 ---
 
