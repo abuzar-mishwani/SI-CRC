@@ -15,12 +15,12 @@ This repository provides:
 
 ## Benchmark Results Overview
 
-| Evaluation Setting | Primary Model | Script Transfer | Target Bound ($\alpha$) | Empirical FNR | Set Size ($|\mathcal{C}|$) | Guarantee Status |
+| Evaluation Setting | Primary Model | Script Transfer | Target Bound | Empirical FNR | Average Set Size | Guarantee Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **In-Domain Native** | mBERT (Urdu) | Urdu $\to$ Urdu | $\le 0.05$ | **0.0384** | 1.34 | Valid ($\le \alpha$) |
-| **In-Domain Roman** | mBERT (Roman) | Roman $\to$ Roman | $\le 0.05$ | **0.0412** | 1.48 | Valid ($\le \alpha$) |
-| **Cross-Script Shift** | mBERT (Urdu) | Urdu $\to$ Roman | $\le 0.05$ | **0.8171** | 1.02 | **Violated (81.7%)** |
-| **Cross-Script Shift** | mBERT (Roman) | Roman $\to$ Urdu | $\le 0.05$ | **0.3120** | 1.15 | **Violated (31.2%)** |
+| **In-Domain Native** | mBERT (Urdu) | Urdu &rarr; Urdu | &le; 0.05 | **0.0384** | 1.34 | Valid (&le; 0.05) |
+| **In-Domain Roman** | mBERT (Roman) | Roman &rarr; Roman | &le; 0.05 | **0.0412** | 1.48 | Valid (&le; 0.05) |
+| **Cross-Script Shift** | mBERT (Urdu) | Urdu &rarr; Roman | &le; 0.05 | **0.8171** | 1.02 | **Violated (81.7%)** |
+| **Cross-Script Shift** | mBERT (Roman) | Roman &rarr; Urdu | &le; 0.05 | **0.3120** | 1.15 | **Violated (31.2%)** |
 
 ---
 
