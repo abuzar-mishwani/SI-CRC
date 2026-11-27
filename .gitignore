@@ -1,0 +1,23 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large model binaries (hosted on Hugging Face Hub)
+*.safetensors
+*.bin
+*.pt
+*.pth
+checkpoints/
+
+# Logs
+*.log

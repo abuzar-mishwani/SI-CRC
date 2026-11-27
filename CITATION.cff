@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or algorithm in your work, please cite it as below."
+authors:
+  - family-names: "Mishwani"
+    given-names: "Abu Zar"
+    affiliation: "Department of Computer Science, University of Chitral"
+  - family-names: "Khan"
+    given-names: "Muhammad Sadiq"
+    affiliation: "Department of Computer Science, University of Chitral"
+title: "Script-Invariant Conformal Risk Control for Urdu and Roman Urdu Clinical Screening"
+version: 1.0.0
+date-released: 2026-11-27
+url: "https://github.com/abuzar-mishwani/SI-CRC"
+repository-code: "https://github.com/abuzar-mishwani/SI-CRC"
+keywords:
+  - "conformal prediction"
+  - "conformal risk control"
+  - "mental health screening"
+  - "low-resource nlp"
+  - "urdu"
+  - "roman urdu"
