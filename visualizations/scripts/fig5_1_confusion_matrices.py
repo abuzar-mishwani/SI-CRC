@@ -1,9 +1,8 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """
 Figure 5.1: In-Domain vs. Cross-Script Multi-Class Confusion Matrices
 Publication-Quality Academic Redesign (Unified Monochromatic Palette, Zero Overlap)
 Author: Abu Zar Mishwani (M.Phil. CS Scholar, University of Chitral)
-Supervisor: Dr. Muhammad Sadiq Khan
 """
 
 import os
@@ -105,3 +104,4 @@ def generate_figure(output_dirs=['visualizations/figures', 'figures']):
 
 if __name__ == '__main__':
     generate_figure()
+

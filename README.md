@@ -110,7 +110,7 @@ All fine-tuned checkpoints and benchmark partitions are published on the **Huggi
 ```bibtex
 @article{mishwani2026sicrc,
   title={Script-Invariant Conformal Risk Control for Urdu and Roman Urdu Clinical Screening},
-  author={Mishwani, Abu Zar and Khan, Muhammad Sadiq},
+  author={Mishwani, Abu Zar},
   journal={arXiv preprint},
   year={2026}
 }

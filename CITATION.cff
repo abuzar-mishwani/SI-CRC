@@ -4,9 +4,6 @@ authors:
   - family-names: "Mishwani"
     given-names: "Abu Zar"
     affiliation: "Department of Computer Science, University of Chitral"
-  - family-names: "Khan"
-    given-names: "Muhammad Sadiq"
-    affiliation: "Department of Computer Science, University of Chitral"
 title: "Script-Invariant Conformal Risk Control for Urdu and Roman Urdu Clinical Screening"
 version: 1.0.0
 date-released: 2026-11-27

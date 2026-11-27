@@ -1,9 +1,8 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """
 Figure 5.3: Conformal Prediction Set Cardinality vs. Risk Tolerance Budget (alpha in [0.01, 0.20])
 Publication-Quality Academic Redesign (Zero Overlap, Restrained Academic Palette)
 Author: Abu Zar Mishwani (M.Phil. CS Scholar, University of Chitral)
-Supervisor: Dr. Muhammad Sadiq Khan
 """
 
 import os
@@ -97,8 +96,8 @@ def generate_figure(output_dirs=['visualizations/figures', 'figures']):
     # NO CROSSING ARROWS!
     callout_text = (
         "Operating Efficiency Gain ($\\alpha = 0.05$):\n"
-        f"• Conformal Screening: $|C| = {s_in_05:.2f}$ labels\n"
-        f"• Exact Noncoverage:  $|C| = {e_in_05:.2f}$ labels\n"
+        f"â€¢ Conformal Screening: $|C| = {s_in_05:.2f}$ labels\n"
+        f"â€¢ Exact Noncoverage:  $|C| = {e_in_05:.2f}$ labels\n"
         f"Set Size Reduction:   -{e_in_05 - s_in_05:.2f} labels (-43.1%)"
     )
     ax.text(0.145, 3.15, callout_text, fontsize=7.6, fontweight='bold', color=c_charcoal,
@@ -144,3 +143,4 @@ def generate_figure(output_dirs=['visualizations/figures', 'figures']):
 
 if __name__ == '__main__':
     generate_figure()
+

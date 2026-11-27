@@ -1,9 +1,8 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """
 Master Build Script for All Thesis Figures
 Runs all 9 figure generators, verifies PNG and SVG output artifacts, and prints an academic inventory.
 Author: Abu Zar Mishwani (M.Phil. CS Scholar, University of Chitral)
-Supervisor: Dr. Muhammad Sadiq Khan
 """
 
 import os
@@ -70,3 +69,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

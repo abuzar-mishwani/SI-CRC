@@ -1,9 +1,8 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """
 Figure 5.5: Exploratory Pareto Frontier: SI-CRC Fragmentation Heuristic vs. Uniform Threshold Expansion
 Publication-Quality Academic Redesign (Zero Overlap, Restrained Academic Palette)
 Author: Abu Zar Mishwani (M.Phil. CS Scholar, University of Chitral)
-Supervisor: Dr. Muhammad Sadiq Khan
 """
 
 import os
@@ -147,3 +146,4 @@ def generate_figure(output_dirs=['visualizations/figures', 'figures']):
 
 if __name__ == '__main__':
     generate_figure()
+

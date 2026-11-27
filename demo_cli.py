@@ -1,7 +1,6 @@
 """
 Interactive CLI Demo for Multilingual Mental Health Screening with Conformal Risk Control
-Author: Abu Zar Mishwani (M.Phil. CS Scholar, University of Chitral)
-Supervisor: Dr. Muhammad Sadiq Khan
+Author: Abu Zar Mishwani (University of Chitral)
 
 Usage:
   Interactive Mode:
