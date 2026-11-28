@@ -15,12 +15,18 @@ This repository provides:
 
 ## Benchmark Results Overview
 
-| Evaluation Setting | Primary Model | Script Transfer | Target Bound | Empirical FNR | Average Set Size | Guarantee Status |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **In-Domain Native** | mBERT (Urdu) | Urdu &rarr; Urdu | &le; 0.05 | **0.0384** | 1.34 | Valid (&le; 0.05) |
-| **In-Domain Roman** | mBERT (Roman) | Roman &rarr; Roman | &le; 0.05 | **0.0412** | 1.48 | Valid (&le; 0.05) |
-| **Cross-Script Shift** | mBERT (Urdu) | Urdu &rarr; Roman | &le; 0.05 | **0.8171** | 1.02 | **Violated (81.7%)** |
-| **Cross-Script Shift** | mBERT (Roman) | Roman &rarr; Urdu | &le; 0.05 | **0.3120** | 1.15 | **Violated (31.2%)** |
+All metrics below match the held-out test partition ($m = 821$ positive cases) and 100-split repeated Monte Carlo evaluations at target risk $\alpha = 0.05$:
+
+| Evaluation Setting | Primary Model | Script Transfer | Test Risk (m=821) | 100-Split Mean Risk | Avg Set Size | Guarantee Status |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| **In-Domain Roman** | mBERT | Roman &rarr; Roman | **3.05%** | **4.80%** &plusmn; 1.12% | 1.35 | Valid (&le; 0.05) |
+| **In-Domain Native** | mBERT | Nastaliq &rarr; Nastaliq | **3.29%** | **4.98%** &plusmn; 1.15% | 1.46 | Valid (&le; 0.05) |
+| **In-Domain Roman** | XLM-RoBERTa | Roman &rarr; Roman | **4.87%** | **4.87%** &plusmn; 1.05% | 1.35 | Valid (&le; 0.05) |
+| **In-Domain Native** | XLM-RoBERTa | Nastaliq &rarr; Nastaliq | **5.60%** | **4.79%** &plusmn; 1.00% | 1.25 | Valid in Expectation |
+| **Cross-Script Shift** | mBERT | Nastaliq &rarr; Roman | **77.59%** | **81.71%** &plusmn; 2.96% | 1.18 | **Breached (100% splits)** |
+| **Cross-Script Shift** | mBERT | Roman &rarr; Nastaliq | **7.55%** | **15.80%** &plusmn; 4.78% | 1.84 | **Breached (99% splits)** |
+| **Cross-Script Shift** | XLM-RoBERTa | Nastaliq &rarr; Roman | **43.12%** | **40.14%** &plusmn; 4.01% | 1.14 | **Breached (100% splits)** |
+| **Cross-Script Shift** | XLM-RoBERTa | Roman &rarr; Nastaliq | **19.37%** | **17.84%** &plusmn; 2.82% | 1.61 | **Breached (100% splits)** |
 
 ---
 
