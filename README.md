@@ -77,7 +77,10 @@ python experiments/run_full_comparison.py
 
 ## Interactive Clinical Screening Studio
 
-Launch the local interactive application:
+**Live Cloud Demo:** [Launch SI-CRC Interactive Screening App](https://si-crc-mq8s3n8lkxh42r37mnhxwh.streamlit.app/)  
+**Hugging Face Showcase:** [Urdu & Roman Urdu Conformal Screening Space](https://huggingface.co/spaces/mishwani7/Urdu-Roman-Urdu-Conformal-Screening)
+
+Or launch locally:
 
 ```bash
 streamlit run app.py
